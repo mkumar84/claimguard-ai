@@ -2,7 +2,7 @@
 
 **Human-in-the-Loop Claims Audit Dashboard**
 
-> A working proof-of-concept addressing the AI governance gap in insurance claims operations — built by [Mahesh Kumar](https://linkedin.com/in/maheshkumar), Lead PO GenAI at RBC Insurance.
+> A working proof-of-concept addressing the AI governance gap in insurance claims operations — built by [Mahesh Kumar](https://www.linkedin.com/in/maheshkumar3/), AI Product Manager. Personal portfolio work, separate from any employer.
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Lovable-blue?style=for-the-badge)](https://claimguard-ai.lovable.app)
 [![GitHub](https://img.shields.io/badge/GitHub-mkumar84-black?style=for-the-badge&logo=github)](https://github.com/mkumar84)
@@ -169,15 +169,12 @@ This is a **portfolio proof-of-concept** demonstrating AI product management and
 
 ## 👤 About the Author
 
-**Mahesh Kumar** — Lead Product Owner, GenAI Products at RBC Insurance. 17 years in Canadian financial services. Master of Management in AI, Queen's University.
+**Mahesh Kumar**, AI Product Manager. 17+ years in Canadian financial services. Master of Management in AI, Queen's University.
 
-Built CLARA (claims intelligence AI), NBA/IIS Referral Engine, and Applied AI Program at RBC Insurance.
-
-- 🔗 [LinkedIn](https://linkedin.com/in/maheshkumar)
+- 🌐 [maheshkumarai.com](https://maheshkumarai.com)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/maheshkumar3/)
 - 💻 [GitHub](https://github.com/mkumar84)
-
-*Open to Director / Senior Manager, AI Product & Governance roles in insurance and financial services.*
 
 ---
 
-*Built with ❤️ as a targeted portfolio piece for the insurance AI governance space.*
+*Built as a portfolio piece for the insurance AI governance space. ClaimGuard AI was the earlier prototype that led to [DecisionTrail](https://github.com/mkumar84/decisiontrail).*
